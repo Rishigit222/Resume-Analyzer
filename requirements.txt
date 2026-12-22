@@ -1,9 +1,8 @@
 streamlit
 pandas
 plotly
-python-dotenv
-groq
 PyPDF2
 python-docx
+groq
+python-dotenv
 pymongo
-scikit-learn

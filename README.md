@@ -26,35 +26,40 @@ This tool helps users upload resumes and get quick AI-driven insights such as ke
   - `python-docx` / `PyPDF2` for text extraction
   - `plotly` for data visualization
   - `pandas` for dashboard data management
-  - `scikit-learn` / `pymongo` (dependencies)
 
 ---
 
-## 💻 Installation & Usage
+## 🚀 Setup Instructions
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/your-username/Resume-Analyzer.git
-   cd Resume-Analyzer
-   ```
+Follow these steps to run the application locally:
 
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 1. Prerequisites
+- Python 3.9+
+- A [Groq API Key](https://console.groq.com/keys)
 
-3. **Set up Environment Variables**:
-   Create a `.env` file in the root directory and add your Groq API key:
-   ```env
-   GROQ_API_KEY=your_api_key_here
-   ```
+### 2. Clone the Repository
+```bash
+git clone https://github.com/shivasync0/Resume-Analyzer.git
+cd Resume-Analyzer
+```
 
-4. **Run the application**:
-   ```bash
-   streamlit run app.py
-   ```
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
 
----
+### 4. Configure Environment Variables
+Create a `.env` file in the root directory and add your Groq API key:
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+### 5. Run the Application
+Start the Streamlit application:
+```bash
+streamlit run app.py
+```
+*The app will automatically open in your default browser at `http://localhost:8501`.*
 
 ## 💡 How It Works
 

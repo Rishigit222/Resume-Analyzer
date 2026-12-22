@@ -1,9 +1,1 @@
-﻿streamlit
-pandas
-plotly
-python-dotenv
-groq
-PyPDF2
-python-docx
-pymongo
-scikit-learn
+-r requirements.txt
